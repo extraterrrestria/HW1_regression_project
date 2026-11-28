@@ -1,0 +1,24 @@
+,coefficient
+num__year,148427.44505857857
+num__km_driven,-30235.619942652433
+num__mileage,34003.653006626264
+num__engine,42566.28717872483
+num__max_power,283053.60397767776
+cat__fuel_Diesel,44928.4825620429
+cat__fuel_LPG,173284.6719735619
+cat__fuel_Petrol,-15046.461314880873
+cat__seller_type_Individual,-101298.76927905534
+cat__seller_type_Trustmark Dealer,-121261.46781888037
+cat__transmission_Manual,-285438.07408488996
+cat__owner_Fourth & Above Owner,-41183.48569763939
+cat__owner_Second Owner,-53943.82285263096
+cat__owner_Test Drive Car,3305426.4008581582
+cat__owner_Third Owner,-38349.86075058252
+cat__seats_4.0,415340.8397036182
+cat__seats_5.0,-174928.463257188
+cat__seats_6.0,-265376.20590393315
+cat__seats_7.0,-170265.29432688942
+cat__seats_8.0,-132099.06540351865
+cat__seats_9.0,-145269.80153155793
+cat__seats_10.0,-118714.49562270497
+cat__seats_14.0,-337236.87600074336
